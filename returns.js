@@ -1,0 +1,140 @@
+/* Thai Capital Fund — monthly returns data file.
+ *
+ * To add next month's numbers, append a new line to RETURNS below.
+ * The whole site recomputes when you reload — table, stats, all charts.
+ *
+ * Fields:
+ *   year   — 4-digit year
+ *   month  — 1..12
+ *   tcm    — Thai Capital monthly net return as a DECIMAL (0.105 = 10.5%)
+ *   spx    — S&P 500 monthly total return as a DECIMAL
+ *
+ * Example for May 2026:
+ *   { year: 2026, month: 5, tcm: 0.012, spx: 0.018 },
+ */
+
+window.RETURNS = [
+  { year: 2017, month:  1, tcm:  0.007, spx:  0.0179 },
+  { year: 2017, month:  2, tcm:  0.002, spx:  0.0397 },
+  { year: 2017, month:  3, tcm:  0.010, spx:  0.0012 },
+  { year: 2017, month:  4, tcm:  0.007, spx:  0.0100 },
+  { year: 2017, month:  5, tcm:  0.052, spx:  0.0141 },
+  { year: 2017, month:  6, tcm:  0.042, spx:  0.0062 },
+  { year: 2017, month:  7, tcm:  0.091, spx:  0.0205 },
+  { year: 2017, month:  8, tcm:  0.086, spx:  0.0030 },
+  { year: 2017, month:  9, tcm:  0.031, spx:  0.0206 },
+  { year: 2017, month: 10, tcm:  0.149, spx:  0.0233 },
+  { year: 2017, month: 11, tcm:  0.031, spx:  0.0305 },
+  { year: 2017, month: 12, tcm: -0.003, spx:  0.0111 },
+
+  { year: 2018, month:  1, tcm:  0.110, spx:  0.0573 },
+  { year: 2018, month:  2, tcm:  0.042, spx: -0.0369 },
+  { year: 2018, month:  3, tcm: -0.074, spx: -0.0254 },
+  { year: 2018, month:  4, tcm: -0.025, spx:  0.0038 },
+  { year: 2018, month:  5, tcm:  0.241, spx:  0.0241 },
+  { year: 2018, month:  6, tcm:  0.010, spx:  0.0062 },
+  { year: 2018, month:  7, tcm: -0.010, spx:  0.0372 },
+  { year: 2018, month:  8, tcm:  0.090, spx:  0.0326 },
+  { year: 2018, month:  9, tcm:  0.008, spx:  0.0057 },
+  { year: 2018, month: 10, tcm: -0.170, spx: -0.0676 },
+  { year: 2018, month: 11, tcm: -0.077, spx:  0.0204 },
+  { year: 2018, month: 12, tcm: -0.311, spx: -0.0903 },
+
+  { year: 2019, month:  1, tcm:  0.230, spx:  0.0801 },
+  { year: 2019, month:  2, tcm:  0.002, spx:  0.0321 },
+  { year: 2019, month:  3, tcm:  0.088, spx:  0.0194 },
+  { year: 2019, month:  4, tcm:  0.106, spx:  0.0405 },
+  { year: 2019, month:  5, tcm: -0.232, spx: -0.0635 },
+  { year: 2019, month:  6, tcm:  0.291, spx:  0.0707 },
+  { year: 2019, month:  7, tcm:  0.102, spx:  0.0144 },
+  { year: 2019, month:  8, tcm: -0.071, spx: -0.0158 },
+  { year: 2019, month:  9, tcm:  0.030, spx:  0.0187 },
+  { year: 2019, month: 10, tcm:  0.087, spx:  0.0217 },
+  { year: 2019, month: 11, tcm:  0.037, spx:  0.0363 },
+  { year: 2019, month: 12, tcm:  0.038, spx:  0.0302 },
+
+  { year: 2020, month:  1, tcm:  0.074, spx: -0.0004 },
+  { year: 2020, month:  2, tcm:  0.010, spx: -0.0824 },
+  { year: 2020, month:  3, tcm: -0.035, spx: -0.1242 },
+  { year: 2020, month:  4, tcm:  0.241, spx:  0.1284 },
+  { year: 2020, month:  5, tcm:  0.083, spx:  0.0476 },
+  { year: 2020, month:  6, tcm:  0.079, spx:  0.0199 },
+  { year: 2020, month:  7, tcm:  0.065, spx:  0.0564 },
+  { year: 2020, month:  8, tcm:  0.030, spx:  0.0723 },
+  { year: 2020, month:  9, tcm:  0.000, spx: -0.0376 },
+  { year: 2020, month: 10, tcm: -0.056, spx: -0.0266 },
+  { year: 2020, month: 11, tcm:  0.002, spx:  0.1095 },
+  { year: 2020, month: 12, tcm:  0.067, spx:  0.0384 },
+
+  { year: 2021, month:  1, tcm:  0.003, spx: -0.0102 },
+  { year: 2021, month:  2, tcm: -0.006, spx:  0.0276 },
+  { year: 2021, month:  3, tcm: -0.015, spx:  0.0438 },
+  { year: 2021, month:  4, tcm:  0.132, spx:  0.0535 },
+  { year: 2021, month:  5, tcm: -0.030, spx:  0.0070 },
+  { year: 2021, month:  6, tcm:  0.138, spx:  0.0233 },
+  { year: 2021, month:  7, tcm: -0.042, spx:  0.0238 },
+  { year: 2021, month:  8, tcm:  0.074, spx:  0.0303 },
+  { year: 2021, month:  9, tcm: -0.117, spx: -0.0465 },
+  { year: 2021, month: 10, tcm:  0.191, spx:  0.0702 },
+  { year: 2021, month: 11, tcm:  0.045, spx: -0.0069 },
+  { year: 2021, month: 12, tcm: -0.068, spx:  0.0448 },
+
+  { year: 2022, month:  1, tcm: -0.181, spx: -0.0517 },
+  { year: 2022, month:  2, tcm:  0.002, spx: -0.0299 },
+  { year: 2022, month:  3, tcm:  0.114, spx:  0.0371 },
+  { year: 2022, month:  4, tcm: -0.335, spx: -0.0865 },
+  { year: 2022, month:  5, tcm: -0.013, spx:  0.0018 },
+  { year: 2022, month:  6, tcm: -0.293, spx: -0.0826 },
+  { year: 2022, month:  7, tcm:  0.571, spx:  0.0924 },
+  { year: 2022, month:  8, tcm: -0.219, spx: -0.0405 },
+  { year: 2022, month:  9, tcm: -0.489, spx: -0.0918 },
+  { year: 2022, month: 10, tcm:  0.004, spx:  0.0810 },
+  { year: 2022, month: 11, tcm:  0.458, spx:  0.0558 },
+  { year: 2022, month: 12, tcm: -0.426, spx: -0.0576 },
+
+  { year: 2023, month:  1, tcm:  0.771, spx:  0.0625 },
+  { year: 2023, month:  2, tcm:  0.117, spx: -0.0241 },
+  { year: 2023, month:  3, tcm:  0.422, spx:  0.0371 },
+  { year: 2023, month:  4, tcm: -0.040, spx:  0.0156 },
+  { year: 2023, month:  5, tcm:  0.214, spx:  0.0046 },
+  { year: 2023, month:  6, tcm:  0.198, spx:  0.0665 },
+  { year: 2023, month:  7, tcm:  0.171, spx:  0.0320 },
+  { year: 2023, month:  8, tcm: -0.085, spx: -0.0163 },
+  { year: 2023, month:  9, tcm: -0.175, spx: -0.0476 },
+  { year: 2023, month: 10, tcm: -0.081, spx: -0.0210 },
+  { year: 2023, month: 11, tcm:  0.317, spx:  0.0913 },
+  { year: 2023, month: 12, tcm:  0.118, spx:  0.0454 },
+
+  { year: 2024, month:  1, tcm:  0.105, spx:  0.0168 },
+  { year: 2024, month:  2, tcm:  0.192, spx:  0.0524 },
+  { year: 2024, month:  3, tcm:  0.078, spx:  0.0322 },
+  { year: 2024, month:  4, tcm: -0.058, spx: -0.0408 },
+  { year: 2024, month:  5, tcm:  0.203, spx:  0.0496 },
+  { year: 2024, month:  6, tcm:  0.122, spx:  0.0359 },
+  { year: 2024, month:  7, tcm: -0.068, spx:  0.0122 },
+  { year: 2024, month:  8, tcm:  0.054, spx:  0.0243 },
+  { year: 2024, month:  9, tcm:  0.013, spx:  0.0209 },
+  { year: 2024, month: 10, tcm:  0.038, spx: -0.0091 },
+  { year: 2024, month: 11, tcm:  0.068, spx:  0.0587 },
+  { year: 2024, month: 12, tcm: -0.036, spx: -0.0238 },
+
+  { year: 2025, month:  1, tcm: -0.063, spx:  0.0278 },
+  { year: 2025, month:  2, tcm:  0.018, spx: -0.0130 },
+  { year: 2025, month:  3, tcm: -0.203, spx: -0.0570 },
+  { year: 2025, month:  4, tcm:  0.054, spx: -0.0076 },
+  { year: 2025, month:  5, tcm:  0.289, spx:  0.0625 },
+  { year: 2025, month:  6, tcm:  0.148, spx:  0.0496 },
+  { year: 2025, month:  7, tcm:  0.085, spx:  0.0223 },
+  { year: 2025, month:  8, tcm: -0.031, spx:  0.0195 },
+  { year: 2025, month:  9, tcm:  0.042, spx:  0.0353 },
+  { year: 2025, month: 10, tcm:  0.037, spx:  0.0223 },
+  { year: 2025, month: 11, tcm: -0.087, spx: -0.0040 },
+  { year: 2025, month: 12, tcm:  0.015, spx:  0.0149 },
+
+  { year: 2026, month:  1, tcm:  0.015, spx:  0.0265 },
+  { year: 2026, month:  2, tcm: -0.056, spx: -0.0167 },
+  { year: 2026, month:  3, tcm: -0.058, spx: -0.0589 },
+  { year: 2026, month:  4, tcm:  0.134, spx:  0.0226 },
+
+  // ↓ Add next month's row below this line.
+];
