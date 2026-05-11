@@ -1,0 +1,237 @@
+/* Thai Capital Fund tearsheet - local site */
+:root {
+  --tcm-blue: #1f4e79;
+  --tcm-blue-light: #2e75b6;
+  --spx-red: #c00000;
+  --ink: #1a1a1a;
+  --muted: #555;
+  --rule: #d9d9d9;
+  --table-head: #f3f3f3;
+  --accent-bg: #eaf2f8;
+  --bg: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5;
+  font-family: "Calibri", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.page {
+  background: var(--bg);
+  width: 8.5in;
+  min-height: 11in;
+  margin: 16px auto;
+  padding: 0.45in 0.5in 0.45in 0.5in;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+  position: relative;
+}
+
+/* Header */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid var(--tcm-blue);
+  padding-bottom: 6px;
+  margin-bottom: 14px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.brand-mark {
+  width: 28px;
+  height: 28px;
+  color: var(--tcm-blue);
+}
+.brand-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--tcm-blue);
+  letter-spacing: 0.2px;
+}
+.report-date {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--tcm-blue);
+}
+
+/* Section headings */
+h2.section {
+  color: var(--tcm-blue);
+  font-size: 16px;
+  margin: 14px 0 6px 0;
+  font-weight: 700;
+}
+
+/* Top row layout */
+.top-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 8px;
+}
+.fund-strategy p {
+  margin: 0;
+  text-align: justify;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  margin-top: 6px;
+}
+table th, table td {
+  padding: 4px 8px;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+}
+table th {
+  background: var(--table-head);
+  font-weight: 700;
+  color: var(--tcm-blue);
+}
+.kv-table td:first-child { color: var(--ink); }
+.kv-table td:last-child  { text-align: right; color: var(--tcm-blue); font-weight: 600; }
+
+.stats-table th { text-align: right; }
+.stats-table th:first-child { text-align: left; }
+.stats-table td { text-align: right; }
+.stats-table td:first-child { text-align: left; }
+
+/* Monthly returns table */
+.returns-table {
+  font-size: 11px;
+  margin-top: 4px;
+}
+.returns-table th, .returns-table td {
+  text-align: center;
+  padding: 3px 4px;
+  border: none;
+  border-bottom: 1px solid var(--rule);
+}
+.returns-table th {
+  background: transparent;
+  color: var(--tcm-blue);
+  font-weight: 700;
+  font-size: 12px;
+  border-bottom: 1px solid var(--rule);
+}
+.returns-table td.year,
+.returns-table th.year { color: var(--tcm-blue-light); font-weight: 700; }
+.returns-table td.ytd,
+.returns-table th.ytd { font-weight: 700; }
+.returns-table td.neg { color: #1a1a1a; }
+.returns-table td.empty { color: transparent; }
+
+/* Disclaimer-italic */
+.fineprint {
+  font-size: 10.5px;
+  font-style: italic;
+  color: var(--muted);
+  margin: 8px 0 0 0;
+  line-height: 1.3;
+}
+
+/* Charts */
+.chart-block {
+  margin-top: 6px;
+  margin-bottom: 6px;
+}
+.chart-block canvas {
+  width: 100% !important;
+  height: 230px !important;
+  display: block;
+}
+.chart-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+/* Footer */
+.page-footer {
+  border-top: 2px solid var(--tcm-blue);
+  margin-top: 14px;
+  padding-top: 6px;
+  font-size: 11px;
+  text-align: center;
+  color: var(--ink);
+}
+.page-footer a {
+  color: var(--tcm-blue);
+  text-decoration: none;
+}
+
+/* Page 2 specific */
+.disclaimer {
+  font-size: 11px;
+  color: var(--ink);
+  text-align: justify;
+  line-height: 1.45;
+}
+.disclaimer h2 {
+  color: var(--tcm-blue);
+  font-size: 16px;
+  margin: 6px 0 6px 0;
+  font-weight: 700;
+}
+.providers-row {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 16px;
+  margin-top: 8px;
+}
+.center-mark {
+  text-align: center;
+  margin-top: 18px;
+  color: var(--tcm-blue);
+}
+.center-mark .firm-name {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+.center-mark .addr {
+  margin-top: 4px;
+  font-size: 11px;
+  color: var(--ink);
+}
+
+/* Navigation between pages */
+.page-nav {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: #ffffffd6;
+  backdrop-filter: blur(4px);
+  border-bottom: 1px solid var(--rule);
+  text-align: center;
+  padding: 8px;
+}
+.page-nav a {
+  margin: 0 10px;
+  color: var(--tcm-blue);
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 13px;
+}
+.page-nav a.active { text-decoration: underline; }
+
+/* Print */
+@media print {
+  html, body { background: #fff; }
+  .page-nav { display: none; }
+  .page { box-shadow: none; margin: 0; width: auto; padding: 0.4in; }
+  .page + .page { page-break-before: always; }
+}

@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Thai Capital Fund, LP — Tearsheet</title>
+<link rel="stylesheet" href="styles.css">
+<!-- Chart.js from CDN. If offline, drop chart.umd.min.js into ./vendor/ and change this line to vendor/chart.umd.min.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<!-- ============================ PAGE 1 ============================ -->
+<section class="page">
+  <header class="page-header">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M16 2 L30 11 L30 13 L24 13 L24 27 L21 27 L21 13 L18 13 L18 27 L15 27 L15 13 L12 13 L12 27 L9 27 L9 13 L3 13 L3 11 Z"
+              fill="currentColor"/>
+      </svg>
+      <div class="brand-name">Thai Capital Fund, LP</div>
+    </div>
+    <div class="report-date" data-report-date>—</div>
+  </header>
+
+  <div class="top-row">
+    <div class="fund-strategy">
+      <h2 class="section">Fund Strategy</h2>
+      <p>Thai Capital Fund, LP is a high conviction, concentrated equity portfolio investing in
+      publicly traded US companies. We target companies with demonstrated success and a clear
+      trajectory for continued growth, but whose growth potential remains under-appreciated by the
+      broader market. We seek to deliver above market returns over the long term by acquiring
+      meaningful positions in companies that we believe possess the most durable economic moats
+      and the highest competitive advantages.</p>
+
+      <table class="kv-table" aria-label="Fund Characteristics and Exposures">
+        <thead><tr><th colspan="2">Fund Characteristics &amp; Exposures</th></tr></thead>
+        <tbody>
+          <tr><td>Geography Focus</td><td>US-Biased</td></tr>
+          <tr><td>Sector Focus</td><td>Agnostic</td></tr>
+          <tr><td>Market Cap Focus</td><td>$1Bn +</td></tr>
+          <tr><td>Average # Positions</td><td>8–25</td></tr>
+          <tr><td>Portfolio Type</td><td>Long + Option Overlay</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="fund-info">
+      <table class="kv-table" aria-label="Management Firm Profile">
+        <thead><tr><th colspan="2">Management Firm Profile</th></tr></thead>
+        <tbody>
+          <tr><td>Headquarters</td><td>Duluth, GA</td></tr>
+          <tr><td>Portfolio Manager</td><td>Danny Thai</td></tr>
+          <tr><td>Inception Date</td><td>January 2017</td></tr>
+          <tr><td>Employee Ownership</td><td>100%</td></tr>
+        </tbody>
+      </table>
+
+      <table class="stats-table" id="stats-table" aria-label="Portfolio Statistics">
+        <thead>
+          <tr><th>Portfolio Statistics</th><th>TCM</th><th>SPX</th></tr>
+        </thead>
+        <tbody><!-- filled by app.js --></tbody>
+      </table>
+    </div>
+  </div>
+
+  <h2 class="section">Net Performance</h2>
+  <table class="returns-table" id="returns-table">
+    <thead>
+      <tr>
+        <th class="year">YEAR</th>
+        <th>JAN</th><th>FEB</th><th>MAR</th><th>APR</th><th>MAY</th><th>JUN</th>
+        <th>JUL</th><th>AUG</th><th>SEP</th><th>OCT</th><th>NOV</th><th>DEC</th>
+        <th class="ytd">YTD</th>
+      </tr>
+    </thead>
+    <tbody><!-- filled by app.js --></tbody>
+  </table>
+
+  <p class="fineprint">
+    *Performance data prior to January 2025, reflects the historical results of a legacy share class no longer
+    available for new investment. This legacy structure carried a 0% management fee and a tiered performance
+    fee (30% in Year 1; 25% in Year 2; 20% thereafter). Performance data from January 2025, to present
+    represents the “Family” shareclass, which is subject to a 1% management fee and 20% performance fee.
+    Performance results are shown net of fees and include the reinvestment of dividends. Past performance is
+    not indicative of future results. All investments involve the risk of loss, including loss of principal.
+    The S&amp;P 500 Index is shown for comparison purposes only; it reflects the reinvestment of dividends and
+    does not represent the strategy’s portfolio. The index may not be the most relevant benchmark for all investors.
+  </p>
+
+  <h2 class="section">Net Return Since Inception</h2>
+  <div class="chart-block"><canvas id="chart-cumulative"></canvas></div>
+
+  <h2 class="section">Monthly Net Returns</h2>
+  <div class="chart-block"><canvas id="chart-monthly"></canvas></div>
+
+  <footer class="page-footer">
+    2180 Satellite Blvd., Suite 400, Duluth, GA 30097 &nbsp;|&nbsp;
+    470-282-6636 &nbsp;|&nbsp;
+    <a href="mailto:info@thaicapital.com">info@thaicapital.com</a> &nbsp;|&nbsp;
+    <a href="https://www.thaicapital.com">www.thaicapital.com</a>
+  </footer>
+</section>
+
+<!-- ============================ PAGE 2 ============================ -->
+<section class="page">
+  <header class="page-header">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M16 2 L30 11 L30 13 L24 13 L24 27 L21 27 L21 13 L18 13 L18 27 L15 27 L15 13 L12 13 L12 27 L9 27 L9 13 L3 13 L3 11 Z"
+              fill="currentColor"/>
+      </svg>
+      <div class="brand-name">Thai Capital Fund, LP</div>
+    </div>
+    <div class="report-date" data-report-date>—</div>
+  </header>
+
+  <div class="chart-row">
+    <div>
+      <h2 class="section">12 Months Net Return</h2>
+      <div class="chart-block"><canvas id="chart-12mo"></canvas></div>
+    </div>
+    <div>
+      <h2 class="section">12-Mo Rolling Correlation</h2>
+      <div class="chart-block"><canvas id="chart-corr"></canvas></div>
+      <p style="text-align:right; font-size: 11px; color: #555; margin: 2px 4px 0 0;">
+        <span data-lifetime-corr>Lifetime Average —</span>
+      </p>
+    </div>
+  </div>
+
+  <div class="providers-row">
+    <table class="kv-table" aria-label="Service Providers">
+      <thead><tr><th colspan="2">Service Providers</th></tr></thead>
+      <tbody>
+        <tr><td>Administrator</td><td>STP Investment Services</td></tr>
+        <tr><td>Custodian</td><td>Interactive Brokers</td></tr>
+        <tr><td>Broker</td><td>Interactive Brokers</td></tr>
+        <tr><td>Auditor</td><td>CohnRetznick Advisory</td></tr>
+        <tr><td>Legal</td><td>Cott Law Group</td></tr>
+        <tr><td>Compliance</td><td>Regulatory Compliance Solutions</td></tr>
+      </tbody>
+    </table>
+
+    <table class="stats-table" aria-label="Terms and Conditions">
+      <thead>
+        <tr><th>Terms &amp; Conditions</th><th>Founder</th><th>Class A</th><th>Class B</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Minimum Subscription</td><td>3M</td><td>1M</td><td>200k</td></tr>
+        <tr><td>Redemption Frequency</td><td>Quarterly</td><td>Quarterly</td><td>Quarterly</td></tr>
+        <tr><td>Mgt./Perf. Fee</td><td>1/10</td><td>1.5/15</td><td>2/20</td></tr>
+        <tr><td>Max Capital</td><td>30M</td><td>N/A</td><td>N/A</td></tr>
+        <tr><td>Subscription Frequency</td><td>Monthly</td><td>Monthly</td><td>Monthly</td></tr>
+        <tr><td>Written Notice</td><td>60 Days</td><td>60 Days</td><td>60 Days</td></tr>
+        <tr><td>Lockup</td><td>24 Mo</td><td>12 Mo</td><td>12 Mo</td></tr>
+        <tr><td>High Water Mark</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="disclaimer">
+    <h2>Disclaimer</h2>
+    <p>These materials contain confidential and proprietary information and are being distributed on a confidential
+    basis by Thai Capital Management, LLC (the “Manager”) to prospective investors in Thai Capital Fund, L.P.
+    (the “Fund”).</p>
+
+    <p>These materials are intended solely for the recipient to whom they are delivered. By accepting this information,
+    the recipient agrees that it will, and will cause its directors, partners, officers, employees and agents to,
+    use the information only to evaluate its potential interest in the Fund and for no other purposes and will not
+    divulge or disseminate such information, directly or indirectly, to any other party. The information contained
+    herein is for informational purposes only and does not constitute an offer to sell or a solicitation to purchase
+    interest in the Fund. Such offers are made only by way of a private offering memorandum delivered to qualified
+    investors.</p>
+
+    <p>The information described herein is qualified in its entirety and superseded by the information in such offering
+    memorandum and the Fund’s Limited Partnership Agreement. The information provided herein is not intended to serve
+    as tax or legal advice and should not be relied upon as such. Any decision to invest should be made only after
+    review of the private offering memorandum and after consultation with the investor's own legal, financial, tax
+    and other professional advisors in order to make an independent determination of the suitability and of such
+    investment and an appreciation of the merits and risks involved. An investment in the Fund may not be suitable
+    for all investors and is intended for experienced and sophisticated investors who are willing to bear the
+    economic risk of the investment, which risks include, among other things, dependence on the services of the
+    investment manager who generally will have broad discretion of investing of Fund assets and the risks associated
+    with the use of leverage. A prospective investor should read the private offering memorandum and governing
+    documents carefully for a more complete discussion of the risks involved with an investment in the Fund.</p>
+
+    <p>Past performance is not indicative of future results and there can be no assurance that targeted returns will
+    be achieved. The Manager does not make any representation or warranty, express or implied, regarding future
+    performance. Information included in this report has been obtained from reliable sources; however, the Manager
+    can not attest to the complete accuracy.</p>
+
+    <p>THIS MATERIAL DOES NOT CONSTITUTE AN OFFER OR SOLICITATION IN ANY JURISDICTION WHERE OR TO ANY PERSON TO WHOM IT
+    WOULD BE UNAUTHORIZED OR UNLAWFUL TO DO SO.</p>
+
+    <p>Please refer to the offering documents for a complete description of all information regarding the Fund, copies
+    of which are available upon request, and which must be reviewed by an investor prior to an investment in the Fund.
+    Prospective investors should inform themselves as to any applicable legal requirements and taxation and exchange
+    control regulations in the countries of their citizenship, residence or domicile which might be relevant. The
+    Manager does not provide accounting, tax or legal advice to its clients.</p>
+  </div>
+
+  <div class="center-mark">
+    <svg viewBox="0 0 32 32" width="38" height="38" aria-hidden="true">
+      <path d="M16 2 L30 11 L30 13 L24 13 L24 27 L21 27 L21 13 L18 13 L18 27 L15 27 L15 13 L12 13 L12 27 L9 27 L9 13 L3 13 L3 11 Z"
+            fill="currentColor"/>
+    </svg>
+    <div class="firm-name">Thai Capital Management, LLC</div>
+    <div class="addr">
+      2180 Satellite Blvd, Suite 400<br>
+      Duluth, Georgia 30097<br>
+      770-239-1898<br>
+      info@thaicapital.com
+    </div>
+  </div>
+</section>
+
+<!-- Data + logic -->
+<script src="data/returns.js"></script>
+<script src="app.js"></script>
+<script>
+  function _tcmBoot() {
+    try { TCM.initAll(); }
+    catch (err) {
+      console.error(err);
+      const pre = document.createElement('pre');
+      pre.style.cssText = 'color:#c00;background:#fff3f3;padding:12px;margin:12px;border:1px solid #f5b5b5;white-space:pre-wrap;';
+      pre.textContent = 'TCM site error: ' + (err && err.message ? err.message : err) +
+        '\n\nIf this says "Chart is not defined", you may be offline. The page loads Chart.js from a CDN — connect to the internet or download chart.umd.min.js into the vendor/ folder and update index.html.';
+      document.body.insertBefore(pre, document.body.firstChild);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', _tcmBoot);
+  else _tcmBoot();
+</script>
+</body>
+</html>
